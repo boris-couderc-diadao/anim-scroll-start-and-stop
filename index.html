@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Lenis Step Scroll</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Section avant -->
+    <section class="spacer">
+        <h2>Section avant</h2>
+        <p>Scrollez pour atteindre la zone de défilement par étapes</p>
+    </section>
+
+    <!-- Section avec défilement par étapes -->
+    <section class="step-section">
+        <div class="step-wrapper">
+            <div class="step-item step--1">
+                <h1>Étape 1</h1>
+                <p>Utilisez la molette pour avancer</p>
+            </div>
+            <div class="step-item step--2">
+                <h1>Étape 2</h1>
+                <p>Continuez à scroller</p>
+            </div>
+            <div class="step-item step--3">
+                <h1>Étape 3</h1>
+                <p>Encore une étape</p>
+            </div>
+            <div class="step-item step--4">
+                <h1>Étape 4</h1>
+                <p>Dernière étape - scrollez pour sortir</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section après -->
+    <section class="spacer">
+        <h2>Section après</h2>
+        <p>Vous avez quitté la zone de défilement par étapes</p>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lenis@1.3.16/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
